@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Icone mta3 tasli7 machakel el kahraba -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Narsmou bar9a bech n3abrou 3al kahraba -->
+    <path
+        android:fillColor="#007568"
+        android:pathData="M14,2 L5,14 H11 L10,22 L20,9 H13 Z"/>
+
+</vector>
