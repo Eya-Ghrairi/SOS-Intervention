@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Icone mta3 tasli7 el climatiseur -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Narsmou flocon bech n3abrou 3al bard -->
+    <path
+        android:fillColor="#007568"
+        android:pathData="M11,2 H13 V10 L20,6 L21,8 L14,12 L21,16 L20,18 L13,14 V22 H11 V14 L4,18 L3,16 L10,12 L3,8 L4,6 L11,10 Z"/>
+
+</vector>
